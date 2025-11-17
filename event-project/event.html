@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-T">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Details</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo"><a href="app.html">Invitation Hub</a></div>
+            <div class="user-info">
+                <span id="profileEmailHeader" class="current-user-email"></span>
+                <img src="" alt="P" id="profilePicHeader" class="header-profile-pic">
+            </div>
+        </div>
+    </header>
+
+    <main class="app-page-content">
+        <div class="event-details-container">
+            <a href="app.html?page=invitationsPage" class="breadcrumb-link"><i class="fas fa-arrow-left"></i> Back to Invitations</a>
+            
+            <div id="eventHero" class="event-hero">
+                <h2 id="eventHeroTitle"></h2>
+            </div>
+
+            <div class="event-details-grid">
+                <div class="event-details-main">
+                    <div class="event-card-detail">
+                        <h3><i class="fas fa-info-circle"></i> Event Details</h3>
+                        <div class="event-details-list">
+                            <p><i class="fas fa-user-tie"></i> <strong>Host:</strong> <span id="eventHostName"></span></p>
+                            <p><i class="fas fa-calendar-alt"></i> <strong>Date:</strong> <span id="eventDate"></span></p>
+                            <p><i class="fas fa-clock"></i> <strong>Time:</strong> <span id="eventTime"></span></p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> <span id="eventLocation"></span></p>
+                        </div>
+                        <div class="event-description">
+                            <strong>About this event:</strong>
+                            <p id="eventDescription"></p>
+                        </div>
+                    </div>
+
+                    <div class="event-card-detail" id="publicComments">
+                        <h3><i class="fas fa-comments"></i> Public Comments</h3>
+                        <form id="commentForm" class="message-form">
+                            <img src="" alt="P" id="commentProfilePic" class="message-profile-pic">
+                            <textarea id="commentText" placeholder="Add a public comment..."></textarea>
+                            <button type="submit" class="primary-button">Post</button>
+                        </form>
+                        <div id="commentList" class="comment-list">
+                            </div>
+                    </div>
+                </div>
+
+                <div class="event-details-sidebar">
+                    <div class="event-card-detail" id="guestInteraction">
+                        <div class="rsvp-section">
+                            <strong><i class="fas fa-check-circle"></i> Your RSVP:</strong>
+                            <div id="rsvpButtons">
+                                </div>
+                        </div>
+                        <div class="message-section">
+                            <strong><i class="fas fa-paper-plane"></i> Message Host (Private)</strong>
+                            <form id="messageForm" class="message-form">
+                                <textarea id="messageText" placeholder="Send a private message..."></textarea>
+                                <button type="submit" class="secondary-button">Send</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="event-card-detail" id="guestList">
+                        <h3><i class="fas fa-users"></i> Who's Coming?</h3>
+                        <div id="attendingList" class="guest-list-avatars">
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/event.js"></script>
+</body>
+</html>
